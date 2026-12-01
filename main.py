@@ -11,6 +11,9 @@ LINE = "That yogurt expired three weeks ago, but expiry dates are just the manuf
 LIMIT = 280
 
 
+# Gate check lives here: the line must fit 1..LIMIT characters.
+
+
 def entry_text() -> str:
     text = LINE.strip()
     assert 1 <= len(text) <= LIMIT, "entry must fit the gate"
